@@ -1,0 +1,301 @@
+<!-- =========================
+FILE 1: index.html
+(Home / Projects Page)
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Arshan Avula | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Inter',sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .bg{
+      position:fixed;
+      width:100%;
+      height:100%;
+      background:
+      radial-gradient(circle at top left,#2563eb44,transparent 30%),
+      radial-gradient(circle at bottom right,#7c3aed44,transparent 30%),
+      #0f172a;
+      z-index:-1;
+    }
+
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:28px 8%;
+      backdrop-filter: blur(12px);
+      position:sticky;
+      top:0;
+      background:rgba(15,23,42,0.7);
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    nav h1{
+      font-size:1.4rem;
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin-left:25px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#60a5fa;
+    }
+
+    .hero{
+      min-height:85vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      padding:0 20px;
+    }
+
+    .hero h2{
+      font-size:4rem;
+      margin-bottom:15px;
+      background:linear-gradient(to right,#60a5fa,#a78bfa);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    .hero p{
+      max-width:700px;
+      color:#cbd5e1;
+      line-height:1.8;
+      font-size:1.1rem;
+    }
+
+    .projects{
+      padding:80px 8%;
+    }
+
+    .section-title{
+      font-size:2.5rem;
+      margin-bottom:50px;
+    }
+
+    .project-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+      gap:35px;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:25px;
+      padding:30px;
+      transition:0.4s;
+      backdrop-filter: blur(12px);
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      border-color:#60a5fa;
+      box-shadow:0 20px 40px rgba(0,0,0,0.4);
+    }
+
+    .tag{
+      display:inline-block;
+      padding:8px 14px;
+      border-radius:999px;
+      background:#2563eb33;
+      color:#93c5fd;
+      font-size:0.85rem;
+      margin-bottom:18px;
+    }
+
+    .card h3{
+      font-size:1.7rem;
+      margin-bottom:15px;
+    }
+
+    .card p{
+      color:#cbd5e1;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .learned{
+      margin-top:20px;
+      padding-top:20px;
+      border-top:1px solid rgba(255,255,255,0.08);
+    }
+
+    .learned h4{
+      margin-bottom:10px;
+      color:#93c5fd;
+    }
+
+    .learned ul{
+      padding-left:20px;
+      color:#dbeafe;
+      line-height:1.8;
+    }
+
+    .video-box{
+      margin-top:20px;
+      padding:30px;
+      border:2px dashed rgba(255,255,255,0.15);
+      border-radius:18px;
+      text-align:center;
+      color:#94a3b8;
+    }
+
+    footer{
+      padding:40px;
+      text-align:center;
+      color:#94a3b8;
+    }
+
+    @media(max-width:768px){
+      .hero h2{
+        font-size:2.7rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<nav>
+  <h1>Arshan Avula</h1>
+
+  <div>
+    <a href="index.html">Projects</a>
+    <a href="about.html">About Me</a>
+    <a href="resume.html">Resume</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <h2>My Coding Portfolio</h2>
+
+  <p>
+    Welcome to my portfolio website. This year I learned the fundamentals of Java programming,
+    object-oriented programming, and how to create interactive applications through different
+    class projects. Below are two projects that helped develop my understanding of coding concepts
+    and problem solving.
+  </p>
+</section>
+
+<section class="projects">
+
+  <h2 class="section-title">Featured Projects</h2>
+
+  <div class="project-grid">
+
+    <!-- PROJECT 1 -->
+    <div class="card">
+
+      <div class="tag">Java • Scanner Input</div>
+
+      <h3>YARR Username Generator</h3>
+
+      <p>
+        The YARR Username Generator is a Java application that creates unique usernames
+        from a user's first and last name. The program asks the user for input using a Scanner,
+        separates the names, shortens them, and combines them with a randomly generated number
+        to produce a custom username.
+      </p>
+
+      <p>
+        This project introduced me to working with user input, loops, substring methods,
+        conditional statements, and random number generation.
+      </p>
+
+      <div class="video-box">
+        <video width="100%" controls style="border-radius:16px;">
+        <source src="yarr-demo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+        </video>
+      </div>
+
+      <div class="learned">
+        <h4>What I Learned</h4>
+
+        <ul>
+          <li>Using Scanner for user input</li>
+          <li>String manipulation with substring()</li>
+          <li>Working with loops and conditionals</li>
+          <li>Generating random numbers in Java</li>
+          <li>Creating methods to organize code</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="card">
+
+      <div class="tag">Java • Object-Oriented Programming</div>
+
+      <h3>MediaLib</h3>
+
+      <p>
+        MediaLib is a Java project that manages books and movies using multiple custom classes.
+        The program stores information such as titles, authors, durations, and ratings while
+        demonstrating how objects interact with one another.
+      </p>
+
+      <p>
+        This project helped me understand object-oriented programming concepts and how to build
+        larger programs using constructors, accessor methods, mutator methods, and object comparison.
+      </p>
+
+      <div class="learned">
+        <h4>What I Learned</h4>
+
+        <ul>
+          <li>Creating custom Java classes</li>
+          <li>Using constructors to initialize objects</li>
+          <li>Creating accessor/getter methods</li>
+          <li>Creating mutator/setter methods</li>
+          <li>Using equals() methods to compare objects</li>
+          <li>Understanding object interaction in programs</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+  © 2026 Arshan Avula • Portfolio Website
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,211 @@
+<!-- =========================
+FILE 2: about.html
+(Placeholder About Page)
+========================= -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About Me | Arshan Avula</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Inter',sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+      overflow-x:hidden;
+    }
+
+    .bg{
+      position:fixed;
+      width:100%;
+      height:100%;
+      background:
+      radial-gradient(circle at top left,#2563eb44,transparent 30%),
+      radial-gradient(circle at bottom right,#7c3aed44,transparent 30%),
+      #0f172a;
+      z-index:-1;
+    }
+
+    nav{
+      width:100%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:28px 8%;
+      backdrop-filter: blur(12px);
+      position:sticky;
+      top:0;
+      background:rgba(15,23,42,0.7);
+      border-bottom:1px solid rgba(255,255,255,0.08);
+    }
+
+    nav h1{
+      font-size:1.4rem;
+      font-weight:700;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      margin-left:25px;
+      transition:0.3s;
+      font-weight:500;
+    }
+
+    nav a:hover{
+      color:#60a5fa;
+    }
+
+    .container{
+      min-height:85vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      padding:40px;
+    }
+
+    .card{
+      max-width:900px;
+      width:100%;
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.08);
+      border-radius:30px;
+      padding:60px;
+      backdrop-filter: blur(14px);
+    }
+
+    h2{
+      font-size:3rem;
+      margin-bottom:20px;
+      background:linear-gradient(to right,#60a5fa,#a78bfa);
+      -webkit-background-clip:text;
+      -webkit-text-fill-color:transparent;
+    }
+
+    p{
+      color:#cbd5e1;
+      line-height:1.9;
+      font-size:1.1rem;
+    }
+
+    .video-placeholder{
+      margin-top:40px;
+      border:2px dashed rgba(255,255,255,0.15);
+      border-radius:20px;
+      padding:50px;
+      text-align:center;
+      color:#94a3b8;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<nav>
+  <h1>Arshan Avula</h1>
+
+  <div>
+    <a href="index.html">Projects</a>
+    <a href="about.html">About Me</a>
+    <a href="resume.html">Resume</a>
+  </div>
+</nav>
+
+<section class="container">
+
+<div class="card">
+
+  <h2>About Me</h2>
+
+  <p style="margin-bottom:25px;">
+    Hi, I'm <strong>Arshan Avula</strong>, a high school student passionate about
+    computer science, artificial intelligence, finance, and technology innovation.
+    I'm currently in 11th grade and have spent the last several years exploring
+    programming through classes, projects, competitions, and leadership opportunities.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    My journey into coding started in 7th grade at Fallon Middle School through
+    App Creators and Computer Science electives, where I first learned to build apps
+    using MIT App Inventor. Since then, I’ve continued learning and expanding my
+    skills through different computer science classes and independent projects.
+    Over time, I’ve learned Python, HTML, JavaScript, and Java.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    One of the highlights of my high school experience has been taking Computer Science
+    electives all three years during Period 5. Every year brought amazing experiences,
+    new challenges, and opportunities to collaborate with others who shared the same
+    interests in technology and problem solving.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    Outside of school, I enjoy spending time with friends, playing video games,
+    volunteering at local food banks, and participating in clubs such as AI Club
+    and DECA. Through these activities, I’ve been able to strengthen my teamwork,
+    leadership, and communication skills.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    I’ve also taken on leadership roles, including serving as an Event Coordinator
+    for AI Club and helping lead engineering workshops through SNHS Engineering.
+    During these workshops, I guided K–8 students through hands-on engineering
+    activities and helped encourage younger students to explore STEM and engineering.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    One project I’m especially proud of is my AI-powered finance chatbot, a project
+    I worked on for over 10 weeks. The chatbot analyzes stock information using
+    financial data, evaluates valuation metrics such as P/E ratios, compares stocks
+    to sector averages, and provides buy, hold, or sell recommendations. It also
+    gathers financial news and market information through web parsing techniques.
+    Building this project helped deepen my interests in both AI and finance.
+  </p>
+
+  <p style="margin-bottom:25px;">
+    I also participated in the Congressional App Challenge to gain experience,
+    challenge myself, and share my work with others in the coding community.
+    The experience allowed me to present my ideas, learn from other students,
+    and contribute through open-source collaboration.
+  </p>
+
+  <p style="margin-bottom:35px;">
+    Looking ahead, I hope to study Data Science, Artificial Intelligence,
+    Computer Science, and Business/Finance in college. My goal is to continue
+    building technology that can solve real-world problems while combining my
+    interests in AI, software engineering, and finance.
+  </p>
+
+  <div class="video-placeholder">
+
+    <video width="100%" controls style="border-radius:16px;">
+      <source src="congressional-app-challenge.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+  </div>
+
+</div>
+
+</section>
+
+</body>
+</html>
